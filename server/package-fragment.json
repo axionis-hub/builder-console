@@ -1,0 +1,10 @@
+{
+  "server-dependencies": {
+    "express": "^4.21.0",
+    "cors": "^2.8.5"
+  },
+  "server-scripts": {
+    "server": "node server/index.js",
+    "dev:server": "node --watch server/index.js"
+  }
+}
